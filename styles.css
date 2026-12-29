@@ -9,7 +9,7 @@ article p:first-child {
 }
 
 article p:nth-child(2) {
-    color: green;
+    color: initial;
 }
 
 article p:last-child {
